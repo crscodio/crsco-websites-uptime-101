@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/crescotec.com.ico",
     "slug": "cresco-tec",
     "status": "up",
-    "uptime": "88.30%",
+    "uptime": "88.31%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 268,
-    "timeDay": 152,
-    "timeWeek": 137,
-    "timeMonth": 183,
+    "timeDay": 337,
+    "timeWeek": 150,
+    "timeMonth": 174,
     "timeYear": 268,
     "dailyMinutesDown": {
       "2026-01-06": 44,
@@ -51,11 +51,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.41%",
+    "uptimeYear": "60.66%",
     "time": 424,
-    "timeDay": 446,
-    "timeWeek": 448,
-    "timeMonth": 437,
+    "timeDay": 427,
+    "timeWeek": 457,
+    "timeMonth": 436,
     "timeYear": 425,
     "dailyMinutesDown": {
       "2026-05-06": 146,
@@ -201,8 +201,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   },
   {
@@ -217,9 +216,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 512,
-    "timeDay": 485,
-    "timeWeek": 484,
-    "timeMonth": 495,
+    "timeDay": 497,
+    "timeWeek": 490,
+    "timeMonth": 496,
     "timeYear": 512,
     "dailyMinutesDown": {}
   }
