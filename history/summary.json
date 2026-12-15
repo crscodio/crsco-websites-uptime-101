@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/crescotec.com.ico",
     "slug": "cresco-tec",
     "status": "up",
-    "uptime": "88.31%",
+    "uptime": "88.32%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 268,
-    "timeDay": 400,
-    "timeWeek": 203,
+    "timeDay": 94,
+    "timeWeek": 187,
     "timeMonth": 180,
     "timeYear": 268,
     "dailyMinutesDown": {
@@ -47,16 +47,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "crsco-s1",
     "status": "up",
-    "uptime": "85.81%",
+    "uptime": "85.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.95%",
-    "time": 424,
-    "timeDay": 228,
-    "timeWeek": 426,
+    "uptimeYear": "61.29%",
+    "time": 425,
+    "timeDay": 526,
+    "timeWeek": 412,
     "timeMonth": 429,
-    "timeYear": 425,
+    "timeYear": 426,
     "dailyMinutesDown": {
       "2026-05-06": 146,
       "2026-05-05": 1440,
@@ -199,8 +199,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   },
   {
@@ -215,9 +214,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 512,
-    "timeDay": 428,
-    "timeWeek": 492,
-    "timeMonth": 493,
+    "timeDay": 444,
+    "timeWeek": 491,
+    "timeMonth": 489,
     "timeYear": 512,
     "dailyMinutesDown": {}
   }
