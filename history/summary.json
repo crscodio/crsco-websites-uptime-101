@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 268,
-    "timeDay": 114,
-    "timeWeek": 216,
-    "timeMonth": 181,
+    "timeDay": 129,
+    "timeWeek": 195,
+    "timeMonth": 177,
     "timeYear": 267,
     "dailyMinutesDown": {
       "2026-01-06": 44,
@@ -47,15 +47,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "crsco-s1",
     "status": "up",
-    "uptime": "85.84%",
+    "uptime": "85.85%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.22%",
+    "uptimeYear": "62.49%",
     "time": 425,
-    "timeDay": 412,
-    "timeWeek": 412,
-    "timeMonth": 430,
+    "timeDay": 425,
+    "timeWeek": 413,
+    "timeMonth": 432,
     "timeYear": 426,
     "dailyMinutesDown": {
       "2026-05-06": 146,
@@ -194,8 +194,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -210,9 +209,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 512,
-    "timeDay": 528,
-    "timeWeek": 520,
-    "timeMonth": 490,
+    "timeDay": 443,
+    "timeWeek": 505,
+    "timeMonth": 484,
     "timeYear": 513,
     "dailyMinutesDown": {}
   }
